@@ -2,28 +2,16 @@
 
 > An editing tool that uses AI to transcribe, understand content and search for anything in your footage, integrated with ChatGPT and other AI models
 
-## Documentation
+## Start here
 
-- [README](README.md): project overview and primary usage documentation.
-- [CHANGELOG.md](CHANGELOG.md): version history.
-- [INSTALLATION.md](INSTALLATION.md): installation instructions.
-- [FEATURES.md](FEATURES.md): feature overview.
-- [LICENSE](LICENSE): license terms.
-- [docs/](docs/): detailed technical documentation and references.
+- [README](./README.md): Project overview and primary usage documentation.
 
-## Technology
+## Project documentation
 
-- Python.
+- [Installation](./INSTALLATION.md)
+- [Development](./docs/DEVELOPMENT.md): Development workflow and technical guidance.
+- [Features](./FEATURES.md): Feature overview.
 
-## Project structure
+## Optional
 
-- `UI/`.
-- `docs/`.
-- `help/`.
-- `storytoolkitai/`: StoryToolkitAI application package.
-- `tests/`: automated tests.
-
-## Repository
-
-- [GitHub repository](https://github.com/empresanjanini/StoryToolkitAI)
-- Default branch: `main`.
+- [Changelog](./CHANGELOG.md): Release and change history.
